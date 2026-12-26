@@ -1,0 +1,13 @@
+services:
+  app:
+    image: ghcr.io/rubene107/prueba-pub:latest
+    container_name: prueba-pub-app
+    restart: unless-stopped
+    networks:
+      atlas_default:
+        aliases:
+          - prueba-pub-app
+
+networks:
+  atlas_default:
+    external: true

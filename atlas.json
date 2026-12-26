@@ -1,0 +1,10 @@
+{
+  "name": "prueba-pub",
+  "template": "react-starter",
+  "github_user": "RubenE107",
+  "github_repo": "prueba-pub",
+  "port": 80,
+  "has_db": false,
+  "db_name": "",
+  "created_at": "2026-12-26T03:27:54Z"
+}
